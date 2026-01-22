@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+.hero-section {
+    position: relative;
+    min-height: 70vh;
+    background: linear-gradient(135deg, #ffe5f5 0%, #ffeef8 100%);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 0;
+}
+
+/* SVG Décorations */
+.svg-decoration {
+    position: absolute;
+    pointer-events: none;
+}
+
+.svg-left {
+    top: 0;
+    left: 0;
+    width: 35%;
+    height: 100%;
+}
+
+.svg-right {
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+}
+
+.svg-bottom {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+}
+
+/* Contenu central */
+.hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 2rem;
+}
+
+.logo-container {
+    margin-bottom: 3rem;
+    animation: fadeInDown 1s ease-out;
+}
+
+.logo-container img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.1));
+}
+
+/* Boutons */
+.button-group {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+.btn-custom-blue {
+    background-color: #002179;
+    color: white;
+    border: 3px solid #002179;
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    transition: color 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-custom-blue::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: white;
+    transform: translate(-50%, -50%);
+    transition: width 0.5s ease, height 0.5s ease;
+    z-index: 0;
+}
+
+.btn-custom-blue:hover::before {
+    width: 400px;
+    height: 400px;
+}
+
+.btn-custom-blue span {
+    position: relative;
+    z-index: 1;
+    transition: color 0.3s ease;
+}
+
+.btn-custom-blue:hover {
+    color: #002179;
+    box-shadow: 0 10px 25px rgba(0, 33, 121, 0.3);
+}
+
+.btn-custom-blue:hover span {
+    color: #002179;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .logo-container img {
+        max-width: 280px;
+    }
+
+    .button-group {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .btn-custom-blue {
+        font-size: 0.9rem;
+        padding: 12px 30px;
+    }
+
+    .svg-left,
+    .svg-right {
+        width: 45%;
+    }
+}

@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salle de Sport Brive</title>
+    <link rel="icon" type="image/png" href="img/Logo_TF.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome CDN la plus récente -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome ancienne version pour l'icône Facebook -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+    <!-- Leaflet CSS et JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <!-- fin Leaflet CSS et JS -->
+    <!-- Polyfill Smooth Scroll pour gérer le scroll sur la flêche de l'entête -->
+    <script src="https://cdn.jsdelivr.net/gh/iamdustan/smoothscroll@master/dist/smoothscroll.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style_entete.css">
+</head>
+
+<body class="lead">
+    <!-- Top Bar -->
+    <div class="top-bar fixed-top">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <i class="fas fa-phone"></i> 05.55.17.24.42 | <i class="fas fa-envelope"></i>
+                    contact.trainingform@gmail.com | <a href="https://www.facebook.com/Brive19/" target="_blank"><i
+                            class="fa fa-facebook-square" style="color: white;"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Menu Navbar -->
+    <!-- Include the menu.html file here appelé par un script JS asynchrone en utilisant l'API fetch -->
+    <!-- <div id="menu-container"></div> -->
+    <!-- Menu Navbar en dur -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" style="top: 35px;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/Logo_TF.png" alt="Logo" height="60">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <!-- Menu déroulant principal -->
+                    <li class="nav-item dropdown mx-1">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" id="salleDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-heart me-1"></i>Brive
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="salleDropdown">
+                            <li><a class="dropdown-item" href="#activites"><i class="fas fa-running me-2"></i>Nos
+                                    activités</a></li>
+                            <li><a class="dropdown-item" href="#tarifs"><i class="fas fa-tags me-2"></i>Nos
+                                    tarifs</a>
+                            </li>
+                            <li><a class="dropdown-item" href="#equipe"><i class="fas fa-users me-2"></i>Notre
+                                    équipe</a></li>
+                            <li><a class="dropdown-item" href="#abonnement"><i
+                                        class="fas fa-id-card me-2"></i>Abonnez-vous</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#contact"><i class="fas fa-envelope me-2"></i>Contact</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <!-- Bouton essai -->
+                    <li class="nav-item mx-1">
+                        <button class="btn btn-warning btn-sm fw-bold px-3 py-2 rounded-pill shadow-sm">
+                            <a href="semaine-essai.html" class="text-white"><i class="fas fa-gift me-1"></i>2 semaines
+                                offertes</a>
+                        </button>
+                    </li>
+                    <!-- Menu déroulant pour les activités -->
+                    <li class="nav-item dropdown mx-1">
+                        <a class="nav-link dropdown-toggle" href="#" id="activitesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-list me-1"></i>Activités
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="activitesDropdown">
+                            <li><a class="dropdown-item" href="planning.html"><i
+                                        class="fas fa-calendar-alt me-2"></i>Planning</a></li>
+                            <li><a class="dropdown-item" href="musculation.html"><i
+                                        class="fas fa-weight-hanging me-2"></i>Musculation</a></li>
+                            <li><a class="dropdown-item" href="cardio-training.html"><i
+                                        class="fas fa-heartbeat me-2"></i>Cardio</a>
+                            </li>
+                            <li><a class="dropdown-item" href="yoga.html"><i class="fas fa-spa me-2"></i>Yoga</a></li>
+                            <li><a class="dropdown-item" href="fitness.html"><i
+                                        class="fas fa-dumbbell me-2"></i>Fitness</a>
+                            </li>
+                            <li><a class="dropdown-item" href="pilates.html"><i
+                                        class="fas fa-child me-2"></i>Pilates</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#actualites"><i
+                                        class="fas fa-newspaper me-2"></i>Actualités</a></li>
+                        </ul>
+                    </li>
+                    <!-- Bouton contact -->
+                    <li class="nav-item mx-1">
+                        <a class="btn btn-outline-primary btn-sm px-3 py-2 rounded-pill" href="contact.html">
+                            <i class="fas fa-phone-alt me-1"></i>Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <!-- Décorations SVG gauche -->
+        <svg class="svg-decoration svg-left" viewBox="0 0 400 800" preserveAspectRatio="xMinYMin slice">
+            <path d="M-50,150 Q100,80 200,150 Q150,200 100,250 Q50,200 -50,220 Z" fill="#8b5cf6" opacity="0.9" />
+        </svg>
+
+        <!-- Décorations SVG droite (oiseaux stylisés) -->
+        <svg class="svg-decoration svg-right" viewBox="0 0 500 800" preserveAspectRatio="xMaxYMin slice">
+            <!-- Grand oiseau haut -->
+            <path
+                d="M350,80 Q280,60 250,90 Q260,110 280,120 Q320,100 350,120 Q380,100 420,110 Q440,90 450,70 Q420,50 380,60 Q360,70 350,80 Z"
+                fill="#8b5cf6" opacity="0.95" />
+
+            <!-- Oiseau moyen milieu -->
+            <path
+                d="M380,200 Q340,190 320,210 Q325,225 340,232 Q365,220 380,230 Q400,220 420,225 Q430,215 435,200 Q415,185 390,190 Q385,195 380,200 Z"
+                fill="#8b5cf6" opacity="0.9" />
+
+            <!-- Petit oiseau bas -->
+            <path
+                d="M400,350 Q375,345 365,360 Q368,370 378,375 Q392,368 400,375 Q412,368 422,372 Q428,365 430,355 Q418,345 405,348 Q402,352 400,350 Z"
+                fill="#8b5cf6" opacity="0.85" />
+
+            <!-- Oiseau très petit -->
+            <path
+                d="M420,480 Q405,477 398,487 Q400,494 407,497 Q416,492 420,497 Q427,492 432,494 Q435,488 436,481 Q428,476 422,478 Q421,479 420,480 Z"
+                fill="#8b5cf6" opacity="0.8" />
+        </svg>
+
+        <!-- Grande vague du bas -->
+        <svg class="svg-decoration svg-bottom" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path d="M0,160 Q360,100 720,160 Q1080,220 1440,160 L1440,320 L0,320 Z" fill="#8b5cf6" />
+        </svg>
+
+        <!-- Contenu principal -->
+        <div class="hero-content">
+            <div class="logo-container">
+                <img src="img/Logo2025R-2.png" alt="Training Form Logo">
+            </div>
+
+            <div class="button-group">
+                <a href="#inscription" class="btn-custom-blue"><span>Inscription et Réservation</span></a>
+                <a href="#planning" class="btn-custom-blue"><span>Nouveau Planning 2026</span></a>
+            </div>
+        </div>
+        <!-- Flèche de défilement vers le bas -->
+        <div class="scroll-down">
+            <a href="#activites" class="scroll-down-link" id="scrollDownBtn">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="activites">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12 text-center">
+                    <hr class="thickness">
+                    <h1 class="hero-title">Un vaste choix d’activités dans votre Salle de sport</h1>
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <p class="txt-align-left">Quelles que soient les activités choisies, vous serez toujours
+                                accompagné d’un
+                                professionnel présent à vos côtés. Il établira votre programme à partir d’un bilan
+                                individuel et de vos objectifs. Votre programme sera révisé en fonction des progrès
+                                constatés.</p>
+                            <p class="txt-color-pink txt-align-left">Dans votre salle de sport, vous bénéficiez d’un
+                                accompagnement sur
+                                mesure.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <p>Votre salle de sport vous accueille du lundi au vendredi de 8 h 30 à 20 h 30 et le
+                                samedi de 9 h à 13 h.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Cartes Activités-->
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <!-- Carte Musculation -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/activites/Service-Musculation-2-1.jpg" class="card-img-top"
+                            alt="Salle de musculation" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title mb-3">Musculation</h3>
+                            <p class="card-text flex-grow-1">Que vous souhaitiez développer de la masse musculaire, une
+                                préparation physique spécifique ou simplement vous entretenir, vous trouverez le
+                                matériel adapté. Et les conseils du coach toujours présent à vos côtés si nécessaire...
+                            </p>
+                            <a href="musculation.html" class="btn-custom mt-auto align-self-start">
+                                <span class="btn-text">En savoir plus</span>
+                                <span class="btn-arrow">➤</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Carte Cardio-Training -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/activites/Cardio-653.jpg" class="card-img-top" alt="Équipement de cardio-training"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title mb-3">Cardio-Training</h3>
+                            <p class="card-text flex-grow-1">Le plateau technique de cardio-training met à votre
+                                disposition de nombreux dispositifs (vélos, elliptiques, rameurs, ...). Vous pouvez
+                                compléter ces activités individuelles par 6 cours collectifs hebdomadaires de training
+                                et zumba (sous conditions).</p>
+                            <a href="cardio-training.html" class="btn-custom mt-auto align-self-start">
+                                <span class="btn-text">En savoir plus</span>
+                                <span class="btn-arrow">➤</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Carte Fitness -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/activites/Fitness.jpg" class="card-img-top" alt="Cours de fitness"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title mb-3">Fitness</h3>
+                            <p class="card-text flex-grow-1">19 cours collectifs par semaine pour sculpter et affiner
+                                votre corps. Grande variété parmi les activités proposées allant des étirements
+                                (stretching) aux exercices ciblant plus particulièrement certaines régions du corps
+                                (abdos, fessiers, bras, buste, ...)</p>
+                            <a href="fitness.html" class="btn-custom mt-auto align-self-start">
+                                <span class="btn-text">En savoir plus</span>
+                                <span class="btn-arrow">➤</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte Yoga -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/activites/YogaAccueilR.png" class="card-img-top" alt="Salle de yoga"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title mb-3">Yoga</h3>
+                            <p class="card-text flex-grow-1">6 cours collectifs par semaine pour travailler les postures
+                                (asanas) et le contrôle du souffle (pranayama).
+                                Votre coach vous proposera deux styles de yoga, hatha et dynamique (ashtanga).
+                            </p>
+                            <a href="yoga.html" class="btn-custom mt-auto align-self-start">
+                                <span class="btn-text">En savoir plus</span>
+                                <span class="btn-arrow">➤</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte Pilates -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/activites/PilatesAccueilR.jpg" class="card-img-top" alt="Salle de pilates"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title mb-3">Pilates</h3>
+                            <p class="card-text flex-grow-1">Que vous soyez débutant ou pratiquant confirmé, vous
+                                trouverez votre bonheur parmi les 8 ateliers programmés chaque semaine. Vos coachs vous
+                                proposent une grande variété d’activités avec ou sans instrument.
+                            </p>
+                            <a href="pilates.html" class="btn-custom mt-auto align-self-start">
+                                <span class="btn-text">En savoir plus</span>
+                                <span class="btn-arrow">➤</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Carte Pilates sur appareils -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/activites/PilatesAppareilsAccueilR.png" class="card-img-top"
+                            alt="Pilates sur appareils" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title mb-3">Pilates sur appareils</h3>
+                            <p class="card-text flex-grow-1">Nos cours de Pilates sur matériel (Reformer, Springboard,
+                                Arc Barrel) vous offrent une approche complète et innovante pour sculpter votre corps
+                                tout en douceur.
+                            </p>
+                            <a href="#" class="btn-custom mt-auto align-self-start">
+                                <span class="btn-text">En savoir plus</span>
+                                <span class="btn-arrow">➤</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="tarifs" class="pricing-section">
+        <div class="container text-center">
+            <hr class="thickness">
+            <h1 class="hero-title text-center">Des tarifs adaptés à chaque pratique dans votre Salle de sport</h1>
+            <div class="row mt-4" id="abonnement">
+                <div class="col-md-6">
+                    <p class="txt-align-left">Vous souhaitez vérifier que nos prestations sont conformes à vos attentes
+                        ? Découvrez <span class="txt-color-pink">gratuitement sans engagement</span> nos services en
+                        prenant rendez-vous ici.
+                        Vous voulez faire le tour des cours proposés avant de vous engager ? Dans ce cas, optez pour la
+                        formule <span class="txt-color-pink">semaine découverte.</span>
+                        Si votre consommation est occasionnelle, choisissez <span class="txt-color-pink">nos formules
+                            sans abonnement.</span>
+                        Enfin, si vous recherchez le meilleur rapport qualité/prix, prenez la formule <span
+                            class="txt-color-pink">abonnement annuel</span>
+                        en version<span class="txt-color-pink">solo</span> ou <span class="txt-color-pink">duo</span>.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <img src="img/nos_tarifs.png" alt="Nos tarifs" class="img-fluid mb-4">
+                    <p class="text-center mb-5 tarifs">Nous pouvons aussi vous proposer une offre sur mesure !
+                        Contactez-nous.
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">Musculation Cardio training
+                            <h5>Abonnement</h5>
+                        </div>
+                        <div class="text-center my-4">
+                            <span class="price">36,90</span>
+                            <span class="price-currency">€</span>
+                            <p class="text-muted">/Mois</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Accès
+                                salle musculation</li>
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Accès
+                                plateau de cardio-training</li>
+                            <p class="txt-liste-ref">Cette formule comprend :</p>
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i>
+                                Bilan et programme individuel</li>
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i>
+                                Suivi personnalisé</li>
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i>
+                                Bilan Body coach</li>
+                        </ul>
+                        <a href="https://member.resamania.com/trainingform/" target="_blank"
+                            class="btn-custom mt-auto align-self-start">
+                            <span class="btn-text">S'inscrire</span>
+                            <span class="btn-arrow">➤</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">3 Cours collectifs
+                            <h5>Abonnement</h5>
+                        </div>
+                        <div class="text-center my-4">
+                            <span class="price">39,90</span>
+                            <span class="price-currency">€</span>
+                            <p class="text-muted">/Mois</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Jusqu’à
+                                3 cours par semaine</li>
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Accès
+                                salle musculation</li>
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Accès
+                                plateau de cardio-training</li>
+                            <p class="txt-liste-ref">Formule Duo <span class="txt-color-pink">37,90 €</span> par
+                                personne
+                                Semaine découverte <span class="txt-color-pink">15 €</span></p>
+                        </ul>
+                        <a href="https://member.resamania.com/trainingform/" target="_blank"
+                            class="btn-custom mt-auto align-self-start">
+                            <span class="btn-text">S'inscrire</span>
+                            <span class="btn-arrow">➤</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">6 Cours collectifs
+                            <h5>Abonnement</h5>
+                        </div>
+                        <div class="text-center my-4">
+                            <span class="price">44,90</span>
+                            <span class="price-currency">€</span>
+                            <p class="text-muted">/Mois (engagement 12 mois)</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Jusqu’à
+                                6 cours / semaine</li>
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Accès
+                                salle musculation</li>
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Accès
+                                plateau de cardio-training</li>
+                            <p class="txt-liste-ref">Formule Duo <span class="txt-color-pink">42,90 €</span> par
+                                personne Semaine découverte <span class="txt-color-pink">15 €</span></p>
+                        </ul>
+                        <a href="https://member.resamania.com/trainingform/" target="_blank"
+                            class="btn-custom mt-auto align-self-start">
+                            <span class="btn-text">S'inscrire</span>
+                            <span class="btn-arrow">➤</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">Cours collectif
+                            <h5>Formule sans abonnement</h5>
+                        </div>
+                        <div class="text-center my-4">
+                            <span class="price">12</span>
+                            <span class="price-currency">€</span>
+                            <p class="text-muted">/Séance</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check" style="color: var(--primary-purple);"></i> Accès
+                                cours collectif</li>
+                            <p class="txt-liste-ref">Carnet de 24 séances <span class="txt-color-pink">216 €</span>
+                            <p class="txt-liste-ref">Soit <span class="txt-color-pink">9 € / cours</span></p>
+                            <p class="txt-liste-ref">Carnet de 48 séances <span class="txt-color-pink">384 €</span></p>
+                            <p class="txt-liste-ref">Soit <span class="txt-color-pink">8 € / cours</span></p>
+                            <p class="txt-liste-ref">Formule nominative valable un an</p>
+                            </p>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">Pilates sur appareils
+                            <h5>Séance de 1 heure</h5>
+                        </div>
+                        <div class="text-center my-4">
+                            <span class="price">15</span>
+                            <span class="price-currency">€</span>
+                            <p class="text-muted">/Unité</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <p class="txt-liste-ref">Atelier organisé sur springboard ou arc barrel en groupe de 6
+                                personnes maximum</p>
+                            <p class="txt-liste-ref">Accessible à tous, adhérents ou non</p>
+                            <p class="txt-liste-ref">Carnet de 10 séances <span class="txt-color-pink">140 €</span></p>
+                            <p class="txt-liste-ref">Soit <span class="txt-color-pink">14 € / cours</span></p>
+                            <p class="txt-liste-ref">Formule nominative valable 6 mois</p>
+                            <p class="txt-liste-ref">Carnet de 20 séances <span class="txt-color-pink">260 €</span></p>
+                            <p class="txt-liste-ref">Soit <span class="txt-color-pink">13 € / cours</span></p>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">Coaching personnel
+                            <h5>Séance de 1 heure</h5>
+                        </div>
+                        <div class="text-center my-4">
+                            <span class="price">35</span>
+                            <span class="price-currency">€</span>
+                            <p class="text-muted">/Unité</p>
+                        </div>
+                        <ul class="list-unstyled">
+                            <p class="txt-liste-ref">Tarif réservé aux adhérents, à l’unité <span
+                                    class="txt-color-pink">35 €</span></p>
+                            <p class="txt-liste-ref">Carnet de 4 séances <span class="txt-color-pink">128 €</span></p>
+                            <p class="txt-liste-ref">Soit <span class="txt-color-pink">32 € / séance</span></p>
+                            <p class="txt-liste-ref">Pour les non adhérants, l'unité <span class="txt-color-pink">45
+                                    €</span></p>
+                            <p class="txt-liste-ref">Carnet de 4 séances <span class="txt-color-pink">168 €</span></p>
+                            <p class="txt-liste-ref">Soit <span class="txt-color-pink">42 € / séance</span></p>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="equipe" class="team-section">
+        <div class="container">
+            <hr class="thickness">
+            <h1 class="hero-title text-center">Une équipe de pros à votre service</h1>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <img src="img/equipe_pros/TrainingFormEquipe2.jpg" alt="Équipe" class="img-fluid">
+                </div>
+                <div class="col-md-6">
+                    <p class="text-left mb-5">Confiriez-vous l’entretien de votre véhicule à des amateurs ? Certes non.
+                        Alors faîtes de même avec l’entretien de votre corps. Vos coachs ont tous une spécialité
+                        spécifique mais partagent des qualités communes comme la <span
+                            class="txt-color-pink">bienveillance</span>, la <span class="txt-color-pink">bonne
+                            humeur</span> et le <span class="txt-color-pink">professionnalisme</span>.
+                    </p>
+                    <p class="text-left mb-5"> De gauche à droite, Vincent, Medhi, Magali et Charlène.</p>
+                </div>
+            </div>
+            <!-- Cards Coach-->
+            <section id="hero" class="hero-section1">
+                <div class="container">
+                    <div class="row row-cols-1 row-cols-md-3 g-4">
+                        <!-- Carte Magali -->
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/equipe_pros/MagPortraitEquipe.png" class="card-img-top"
+                                    alt="Magali Godart" style="height: 200px; object-fit: cover;">
+                                <div class="card-body d-flex flex-column">
+                                    <h3 class="card-title mb-3">Magali Godart</h3>
+                                    <h6>Professeure de Yoga et de Pilates</h6>
+                                    <p class="card-text flex-grow-1">Diplômée du Brevet d’Etat des Métiers de la Forme
+                                        en 2004, Magali débute sa carrière en tant qu’éducatrice sportive. Après le
+                                        shiatsu traditionnel, elle découvre les bienfaits du yoga. Elle part en Inde en
+                                        2013 pour se perfectionner et obtenir le diplôme de professeur de yoga. La même
+                                        année elle se forme à la méthode Pilates…
+                                    </p>
+                                    <a href="bio-magali.html" class="btn-custom mt-auto align-self-start">
+                                        <span class="btn-text">En savoir plus</span>
+                                        <span class="btn-arrow">➤</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Carte Charlène -->
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/equipe_pros/Charlene_320_200-1.jpg" class="card-img-top" alt="Charlène"
+                                    style="height: 200px; object-fit: cover;">
+                                <div class="card-body d-flex flex-column">
+                                    <h3 class="card-title mb-3">Charlène</h3>
+                                    <h6>Educatrice sportive</h6>
+                                    <p class="card-text flex-grow-1">Charlène est titulaire du <span
+                                            class="txt-color-pink">BPJEPS</span>. Après 6 années
+                                        d’exercice dans de grandes enseignes sportives parisiennes, Charlène intègre
+                                        l’équipe de TrainingForm. Elle intervient sur les activités de fitness et de
+                                        pilates.</p>
+                                    <a href="bio-charlene.html" class="btn-custom mt-auto align-self-start">
+                                        <span class="btn-text">En savoir plus</span>
+                                        <span class="btn-arrow">➤</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Carte Vincent Coste -->
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/equipe_pros/VincentPortrait.jpg" class="card-img-top" alt="Vincent Cortes"
+                                    style="height: 200px; object-fit: cover;">
+                                <div class="card-body d-flex flex-column">
+                                    <h3 class="card-title mb-3">Vincent Cortes</h3>
+                                    <h6>Educateur sportif</h6>
+                                    <p class="card-text flex-grow-1">Vincent pratique le sport en club dès l’âge de 5
+                                        ans. Il pratique très tôt le basket, pratique passion toujours intacte
+                                        aujourd’hui. Vincent est titulaire du <span class="txt-color-pink">DEUST
+                                            AGAPSC</span> et diplômé du <span class="txt-color-pink">BPJEPS</span>. Ses
+                                        domaines d’intervention : musculation, training, HIIT et plus globalement les
+                                        activités de renforcement musculaire.</p>
+                                    <a href="bio-vincent.html" class="btn-custom mt-auto align-self-start">
+                                        <span class="btn-text">En savoir plus</span>
+                                        <span class="btn-arrow">➤</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr class="thickness">
+            <!-- Contact Section -->
+            <section id="contact" class="py-5">
+                <div class="container">
+                    <h2 class="section-title">Nous contacter</h2>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="feature-card">
+                                <h4 style="color: var(--primary-purple);">Nos coordonnées</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> 7 Rue Lieutenant-Colonel Jean Vérines<br>19100
+                                    Brive-la-Gaillarde
+                                </p>
+                                <p><i class="fas fa-phone"></i> 05.55.17.24.42</p>
+                                <p><i class="fas fa-envelope"></i> contact.trainingform@gmail.com</p>
+                                <h5 class="mt-4" style="color: var(--primary-purple);">Horaires d'ouverture</h5>
+                                <p>Lundi - Vendredi : 8h30 - 20h30<br>
+                                    Samedi : 9h - 13h</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="feature-card">
+                                <h4 style="color: var(--primary-purple);">Restez informé de l’actualité de votre Salle
+                                    de sport Brive</h4>
+                                <h6 class="mt-4">Ne ratez aucun événement organisé dans votre salle de sport Training
+                                    Form en vous abonnant à notre lettre d’information mensuelle.</h6>
+
+                                <form action="#" method="post" class="mt-4" id="subscriptionForm" novalidate>
+                                    <div class="mb-3">
+                                        <input type="text" class="form-control" placeholder="Prénom" name="prenom"
+                                            required>
+                                        <div class="invalid-feedback">
+                                            Veuillez saisir votre prénom.
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="text" class="form-control" placeholder="Nom" name="nom" required>
+                                        <div class="invalid-feedback">
+                                            Veuillez saisir votre nom.
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="email" class="form-control" placeholder="Email" name="email"
+                                            required>
+                                        <div class="invalid-feedback">
+                                            Veuillez saisir une adresse email valide.
+                                        </div>
+                                    </div>
+                                    <a href="#" class="btn-custom mt-auto align-self-start" id="submitLink">
+                                        <span class="btn-text">S'abonner</span>
+                                        <span class="btn-arrow">➤</span>
+                                    </a>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="thickness mt-5">
+                    <h2 class="section-title text-center">Où nous trouver ?</h2>
+                    <!-- Carte Leaflet -->
+                    <div id="osm-map" style="width:600px; height:400px; margin: auto;"></div>
+                </div>
+            </section>
+        </div>
+    </section>
+    <!-- Menu Loader Script -->
+    <!-- <script src="js/menu-loader.js"></script> -->
+    <!-- Footer Loader Script -->
+    <script src="js/footer-loader.js"></script>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const scrollDownBtn = document.getElementById('scrollDownBtn');
+
+            if (scrollDownBtn) {
+                scrollDownBtn.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        // Avec SmoothScroll polyfill, vous pouvez contrôler la vitesse
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start',
+                            // Ces options contrôlent la vitesse (plus la valeur est grande, plus c'est lent)
+                            speed: 2500, // Durée en ms (2.5 seconde)
+                            speedAsDuration: true
+                        });
+                    }
+                });
+            }
+        });
+    </script>
+    <script>
+        const map = L.map('osm-map').setView([45.16222429259073, 1.544751], 22);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap'
+        }).addTo(map);
+
+        L.marker([45.16222429259073, 1.544751]).addTo(map)
+            .bindPopup('<b>Training Form</b> <br>7 Rue Lieutenant-Colonel Jean Vérines<br>19100 Brive-la-Gaillarde')
+            .openPopup();
+
+    </script>
+    <script>
+        document.getElementById('submitLink').addEventListener('click', function (e) {
+            e.preventDefault();
+
+            const form = document.getElementById('subscriptionForm');
+
+            // Ajouter les classes Bootstrap pour la validation
+            form.classList.add('was-validated');
+
+            // Vérifier si le formulaire est valide
+            if (form.checkValidity()) {
+                // Si tout est valide, soumettre le formulaire
+                form.submit();
+            }
+        });
+
+        // Optionnel: Réinitialiser la validation quand l'utilisateur modifie un champ
+        document.querySelectorAll('#subscriptionForm input').forEach(input => {
+            input.addEventListener('input', function () {
+                if (this.classList.contains('is-invalid')) {
+                    this.classList.remove('is-invalid');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

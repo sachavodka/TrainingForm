@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio Charlène - Training Form</title>
+    <link rel="icon" type="image/png" href="img/Logo_TF.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome CDN la plus récente -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome ancienne version pour l'icône Facebook -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style_entete.css">
+    <style>
+        .card-bpjeps {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-container img {
+            max-width: 80px;
+            height: auto;
+        }
+
+        .img-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .img-container img {
+            max-width: 100%;
+            width: 600px;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .title-main {
+            color: #003366;
+            font-weight: bold;
+            font-size: 1.75rem;
+            margin-bottom: 0;
+        }
+
+        .title-sub {
+            color: #8B3FFF;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .title-sub-date {
+            color: #003366;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar fixed-top">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <i class="fas fa-phone"></i> 05.55.17.24.42 | <i class="fas fa-envelope"></i>
+                    contact.trainingform@gmail.com | <a href="https://www.facebook.com/Brive19/" target="_blank"><i
+                            class="fa fa-facebook-square" style="color: white;"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Menu Navbar -->
+    <!-- Include the menu.html file here appelé par un script JS asynchrone en utilisant l'API fetch -->
+    <div id="menu-container"></div>
+
+    <div class="container">
+        <h1 class="hero-title">Au sujet de Charlène</h1>
+        <div class="row row-cols-1 row-cols-md-12 g-4">
+            <!-- Carte Cardio-Training 1 -->
+            <div class="col-md-6">
+                <div class="card-bpjeps">
+                    <div class="row align-items-start">
+                        <div class="col-auto">
+                            <div class="img-container">
+                                <img src="img/bio_charlene/CharlenePilate.jpg" alt="Logo Certification">
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <h4 class="title-main">Charlène vous accompagne pour vous permettre de retrouver ou
+                                conserver la forme</h4>
+                            <br>
+                            <!-- <h6 class="title-sub">Académie Sport Santé</h6> -->
+                            <p class="description lead">
+                                Après 6 années d’expérience comme aide soignante, Charlène décide d’une reconversion
+                                professionnelle dans le domaine de la remise en forme, sa passion.
+                                <br>
+                                Diplôme en poche, elle exerce pendant 6 ans dans de grandes enseignes de sport
+                                parisiennes.
+                                <br>
+                                Elle continue à se former en Pilates, son activité de prédilection.
+                                <br>
+                                Charlène vous accompagne principalement en Pilates et Fitness.
+                                Dynamique, pétillante, c’est avec un immense plaisir qu’elle partagera ces moments de
+                                cours avec vous.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <!-- Carte Cardio-Training 2 -->
+                <div class="container my-4">
+                    <!-- Exemple de carte BPJEPS -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <!-- Logo -->
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_charlene/LogoBPJEPS.jpg" alt="Logo BPJEPS">
+                                </div>
+                            </div>
+
+                            <!-- Contenu -->
+                            <div class="col">
+                                <!-- Titre principal -->
+                                <h4 class="title-main">Obtention du BPJEPS AF</h4>
+
+                                <!-- Sous-titre -->
+                                <h6 class="title-sub">IMF Paris</h6>
+
+                                <!-- Description -->
+                                <p class="description lead">
+                                    Charlène obtient le Brevet Professionnel de la Jeunesse, de l'Éducation Populaire et
+                                    du
+                                    Sport, avec une double spécialité, cours collectifs et haltérophilie/musculation. Ce
+                                    diplôme d'état lui permet de mettre son expérience sportive au profit des adhérents
+                                    deTraining Form.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exemple avec une deuxième carte -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_charlene/IMF-Paris.png" alt="Logo Certification">
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <h4 class="title-main">Qualification Pilates niveau 1</h4>
+                                <h6 class="title-sub">IMF Paris</h6>
+                                <h6 class="title-sub-date">2018</h6>
+                                <p class="description lead">
+                                Maîtrise des fondamentaux techniques et pédagogiques de l’activité PILATES niveau 1.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exemple avec une troisième carte -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_charlene/leaderfit-formation-logo.png" alt="Logo Formation">
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <h4 class="title-main">Qualification Pilates niveau 2</h4>
+                                <h6 class="title-sub">LeaderFit</h6>
+                                <h6 class="title-sub-date">2020</h6>
+                                <p class="description lead">
+                                Apprentissage des mouvements de niveau intermédiaire Pilates et perfectionnement des mouvements Pilates fondamentaux.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exemple avec une quatrième carte -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_charlene/Pilates.png" alt="Logo Formation">
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <h4 class="title-main">Éducatrice Sportive</h4>
+                                <h6 class="title-sub">Clubs de sport Paris</h6>
+                                <h6 class="title-sub-date">2018-2024</h6>
+                                <p class="description lead">
+                                Prend en charge des cours de Fitness et Pilates au sein de grandes enseignes parisiennes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exemple avec une cinquième carte -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_charlene/Logo-petit_TrainingForm.png" alt="Logo Formation">
+                                </div>
+                            </div>
+                            <div class="col">
+                                <h4 class="title-main">Éducatrice Sportive</h4>
+                                <h6 class="title-sub">Training Form</h6>
+                                <h6 class="title-sub-date">2024</h6>
+                                <p class="description lead">
+                                Charlène rejoint TrainingForm en 2024. Elle prend principalement en charge les activités Fitness et Pilates.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Footer Loader Script -->
+    <script src="js/footer-loader.js"></script>
+    <!-- Footer -->
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/menu-loader.js"></script>
+</body>
+
+</html>

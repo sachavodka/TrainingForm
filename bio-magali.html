@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio Magali - Training Form</title>
+    <link rel="icon" type="image/png" href="img/Logo_TF.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome CDN la plus récente -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome ancienne version pour l'icône Facebook -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style_entete.css">
+    <style>
+        .card-bpjeps {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-container img {
+            max-width: 80px;
+            height: auto;
+        }
+
+        .img-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .img-container img {
+            max-width: 100%;
+            width: 600px;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .title-main {
+            color: #003366;
+            font-weight: bold;
+            font-size: 1.75rem;
+            margin-bottom: 0;
+        }
+
+        .title-sub {
+            color: #8B3FFF;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .title-sub-date {
+            color: #003366;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar fixed-top">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <i class="fas fa-phone"></i> 05.55.17.24.42 | <i class="fas fa-envelope"></i>
+                    contact.trainingform@gmail.com | <a href="https://www.facebook.com/Brive19/" target="_blank"><i
+                            class="fa fa-facebook-square" style="color: white;"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Menu Navbar -->
+    <!-- Include the menu.html file here appelé par un script JS asynchrone en utilisant l'API fetch -->
+    <div id="menu-container"></div>
+
+    <div class="container">
+        <h1 class="hero-title">Au sujet de Magali</h1>
+        <div class="row row-cols-1 row-cols-md-12 g-4">
+            <!-- Carte Cardio-Training 1 -->
+            <div class="col-md-6">
+                <div class="card-bpjeps">
+                    <div class="row align-items-start">
+                        <div class="col-auto">
+                            <div class="img-container">
+                                <img src="img/bio_magali/BioMagaliV1.jpg" alt="Magali Pilates">
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <h4 class="title-main">Magali vous accompagne pour vous permettre de retrouver l’harmonie du
+                                corps et de l’esprit</h4>
+                            <br>
+                            <!-- <h6 class="title-sub">Académie Sport Santé</h6> -->
+                            <p class="description lead">
+                                Magali a acquis de ses différentes expériences de solides connaissances théoriques et
+                                pratiques du yoga appliquées aux postures et techniques de respirations.
+                                <br>
+                                De plus, elle a développé, au fil des années de pratique, une expertise dans
+                                l’enseignement de la gymnastique Pilates.
+                                <br>
+                                Son sens de l’écoute, sa bienveillance et ses qualités de pédagogue vous permettront de
+                                tirer pleinement profit de son enseignement.
+                                <br>
+                                Enfin, l’application de ses connaissances en anatomie et physiologie humaines vous
+                                permettront d’effectuer les activités proposées en toute sécurité.
+                                <br>
+                                En complément des cours collectifs, Magali propose aussi des séances de coaching
+                                individuel
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <!-- Carte Cardio-Training 2 -->
+                <div class="container my-4">
+                    <!-- Exemple de carte BPJEPS -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <!-- Logo -->
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_magali/logo_IMPS.jpg" alt="Logo BPJEPS">
+                                </div>
+                            </div>
+
+                            <!-- Contenu -->
+                            <div class="col">
+                                <!-- Titre principal -->
+                                <h4 class="title-main">Diplôme d'éducatrice sportive</h4>
+
+                                <!-- Sous-titre -->
+                                <h6 class="title-sub">IMPS Tours</h6>
+
+                                <!-- Date -->   
+                                <h6 class="title-sub-date">2004</h6>
+
+                                <!-- Description -->
+                                <p class="description lead">
+                                    Passionnée de gymnastique artistique et de danse depuis toujours, Magali envisage de faire de sa passion son métier. Elle intègre l’Institut des Métiers du Sport de Tours pour se former à l’animation et l’encadrement des activités de la remise en forme.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exemple avec une deuxième carte -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_magali/Logo-petit.png" alt="Logo Formation Training Form">
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <h4 class="title-main">Éducatrice Sportive</h4>
+                                <h6 class="title-sub">Training Form</h6>
+                                <h6 class="title-sub-date">2006 – 2013</h6>
+                                <p class="description lead">
+                                Magali rejoint la corrèze en 2006. Elle intègre Training Form sous la direction de son père Francis Godart, fondateur et responsable de la société. Toujours plus soucieuse du bien être de ses clients, elle se forme au shiatsu traditionnel, au Pilates et au Yoga hatha. Durant plusieurs années Magali expérimente le yoga sous diverses formes (shivananda, vinyasa, ashtanga…).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exemple avec une troisième carte -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_magali/tn_VedangasYoga.jpg" alt="Logo Formation Yoga">
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <h4 class="title-main">Professeur certifié Yoga RYS200</h4>
+                                <h6 class="title-sub">Vedangas Rishikesh</h6>
+                                <h6 class="title-sub-date">2013</h6>
+                                <p class="description lead">
+                                    A la recherche d’une pratique plus traditionnelle du Yoga, Magali part en Inde en 2013. Magali se perfectionne à la pratique d’un Yoga des origines au sein de l’école Vedangas. A l’issue de son parcours de formation, Magali obtient le diplôme de professeur de yoga (yoga shastri RYS200 ). Cette reconnaissance lui ouvre les portes de l’enseignement et la propagation de cette discipline.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exemple avec une quatrième carte -->
+                    <div class="card-bpjeps">
+                        <div class="row align-items-start">
+                            <div class="col-auto">
+                                <div class="logo-container">
+                                    <img src="img/bio_magali/Logo-petit.png" alt="Logo Formation Training Form">
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <h4 class="title-main">Professeure de Yoga et Pilates</h4>
+                                <h6 class="title-sub">Training Form</h6>
+                                <h6 class="title-sub-date">2016 – A aujourd’hui</h6>
+                                <p class="description lead">
+                                Magali poursuit avec passion l’enseignement du hatha yoga et du Pilates. Elle a de plus repris la conduite de la société Training Form à la suite de son père, fondateur de celle-ci. Elle est accompagnée dans cette mission de son compagnon Alessandro, indispensable adjoint, et de leur fille Emma.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer Loader Script -->
+    <script src="js/footer-loader.js"></script>
+    <!-- Footer -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/menu-loader.js"></script>
+</body>
+
+</html>

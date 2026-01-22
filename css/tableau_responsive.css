@@ -1,0 +1,153 @@
+:root {
+    --couleur-principale: #8c32e6;
+    --couleur-secondaire: #ffcc00;
+    --couleur-texte: #333333;
+    --couleur-fond: #f8f0ff;
+    --couleur-hover: #cbb6e3;
+    --couleur-ligne-paire: #eb7bd7;
+    --couleur-ligne-impaire: #b587dd;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* padding: 20px; */
+    color: var(--couleur-texte);
+}
+
+.header-title {
+    color: var(--couleur-principale);
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 500;
+    border-bottom: 3px solid var(--couleur-secondaire);
+    padding-bottom: 15px;
+}
+
+.info-icon {
+    color: var(--couleur-principale);
+    margin-left: 5px;
+    font-size: 0.9em;
+    cursor: help;
+}
+
+/* Style du tableau */
+.table-responsive {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.table-custom {
+    margin-bottom: 0;
+    border-collapse: collapse;
+    background-color: var(--couleur-fond);
+}
+
+.table-custom thead th {
+    background-color: var(--couleur-principale);
+    color: white;
+    text-align: center;
+    font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 15px; /* Réduit de 18px à 12px */
+    font-size: 1rem; /* Réduit de 1.1rem à 1rem */
+}
+
+.table-custom tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+/* Alternance de couleurs des lignes */
+.table-custom tbody tr:nth-child(odd) {
+    background-color: var(--couleur-ligne-impaire) !important;
+}
+
+.table-custom tbody tr:nth-child(even) {
+    background-color: var(--couleur-ligne-paire) !important;
+}
+
+.table-custom td {
+    padding: 6px 10px; /* Réduit de 4px vertical à 6px pour meilleure lisibilité */
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid rgba(192, 132, 252, 0.2);
+    font-size: 0.9rem; /* Ajouté pour réduire légèrement la taille du texte */
+}
+
+.table-custom tbody tr:hover {
+    background-color: var(--couleur-hover) !important;
+}
+
+/* Le plus fiable : changer le fond des cellules au survol */
+.table-custom tbody tr:hover td {
+    background-color: var(--couleur-hover) !important;
+    border-color: rgba(192, 132, 252, 0.2);
+}
+
+.badge-cours {
+    background-color: rgba(192, 132, 252, 0.15);
+    color: var(--couleur-principale);
+    font-weight: 600;
+    padding: 5px 10px; /* Réduit de 8px 12px à 5px 10px */
+    border-radius: 20px;
+    display: inline-block;
+    border: 1px solid rgba(192, 132, 252, 0.3);
+    font-size: 0.85rem; /* Ajouté pour réduire la taille */
+}
+
+.cours-cell {
+    font-weight: 600;
+}
+
+.footer-note {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.footer-note i {
+    color: var(--couleur-principale);
+    margin-right: 5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+
+    .table-custom thead th,
+    .table-custom td {
+        padding: 8px 6px; /* Réduit */
+        font-size: 0.85rem;
+    }
+
+    .badge-cours {
+        padding: 4px 8px;
+        font-size: 0.8rem;
+    }
+
+    .header-title {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        padding: 10px;
+    }
+
+    .header-title {
+        font-size: 1.3rem;
+    }
+
+    .table-custom thead th,
+    .table-custom td {
+        padding: 6px 4px; /* Réduit */
+        font-size: 0.8rem;
+    }
+
+    .badge-cours {
+        padding: 3px 6px;
+        font-size: 0.75rem;
+    }
+}
